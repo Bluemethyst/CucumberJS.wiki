@@ -47,6 +47,6 @@ A watering can can water farmland or crops to make them grow faster
 ```js
 // This will create a watering can item without a texture named `kubejs:test_wateringcan`, with a range of 5, and a growth/watering chance of 100%. If no range is specified it will default to 3. If no chance is specified it will default to 100
 StartupEvents.registry("item", (event) => {
-    event.create("test_sickle", "sickle").range(5).chance(20);
+    event.create("test_wateringcan", "wateringcan").range(5).chance(20);
 });
 ```
